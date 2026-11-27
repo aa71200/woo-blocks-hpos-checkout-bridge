@@ -1,0 +1,35 @@
+name: Portfolio checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  composer-checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
+        with:
+          php-version: '8.2'
+          extensions: mbstring, dom, xml
+          coverage: none
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22'
+      - run: git ls-files -z '*.php' | xargs -0 -r -n1 php -l
+      - run: node --check build/index.js
+      - run: composer install --no-interaction --prefer-dist
+      - run: composer phpcs
+      - run: composer test
+  php-quality:
+    uses: aa71200/aa71200/.github/workflows/php-quality.yml@main
+    with:
+      harness_ref: main

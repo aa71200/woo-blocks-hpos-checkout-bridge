@@ -1,0 +1,66 @@
+{
+    "_comment": "Pre-existing findings from the portfolio review. Counts are limited to this file and sniff. Remove entries as code is corrected.",
+    "files": {
+        "build/index.asset.php": {
+            "ERROR Squiz.Commenting.FileComment.Missing": 1,
+            "ERROR WordPress.Files.FileName.NotHyphenatedLowercase": 1
+        },
+        "src/Blocks/CheckoutIntegration.php": {
+            "ERROR WordPress.Files.FileName.InvalidClassFileName": 1,
+            "ERROR WordPress.Files.FileName.NotHyphenatedLowercase": 1
+        },
+        "src/Blocks/StoreApiExtension.php": {
+            "ERROR WordPress.Files.FileName.InvalidClassFileName": 1,
+            "ERROR WordPress.Files.FileName.NotHyphenatedLowercase": 1
+        },
+        "src/Classic/ClassicCheckoutHandler.php": {
+            "ERROR WordPress.Files.FileName.InvalidClassFileName": 1,
+            "ERROR WordPress.Files.FileName.NotHyphenatedLowercase": 1
+        },
+        "src/Cli/VerifyHposCommand.php": {
+            "ERROR WordPress.Files.FileName.InvalidClassFileName": 1,
+            "ERROR WordPress.Files.FileName.NotHyphenatedLowercase": 1
+        },
+        "src/Display/OrderMetaRenderer.php": {
+            "ERROR WordPress.Files.FileName.InvalidClassFileName": 1,
+            "ERROR WordPress.Files.FileName.NotHyphenatedLowercase": 1
+        },
+        "src/Domain/FieldValidator.php": {
+            "ERROR WordPress.Files.FileName.InvalidClassFileName": 1,
+            "ERROR WordPress.Files.FileName.NotHyphenatedLowercase": 1
+        },
+        "src/Domain/OrderMetaRepository.php": {
+            "ERROR WordPress.Files.FileName.InvalidClassFileName": 1,
+            "ERROR WordPress.Files.FileName.NotHyphenatedLowercase": 1
+        },
+        "src/Domain/ValidationResult.php": {
+            "ERROR WordPress.Files.FileName.InvalidClassFileName": 1,
+            "ERROR WordPress.Files.FileName.NotHyphenatedLowercase": 1
+        },
+        "src/Plugin.php": {
+            "ERROR WordPress.Files.FileName.InvalidClassFileName": 1,
+            "ERROR WordPress.Files.FileName.NotHyphenatedLowercase": 1
+        },
+        "tests/Stubs/FakeOrder.php": {
+            "ERROR WordPress.Files.FileName.InvalidClassFileName": 1,
+            "ERROR WordPress.Files.FileName.NotHyphenatedLowercase": 1
+        },
+        "tests/Unit/FieldValidatorTest.php": {
+            "ERROR Squiz.Commenting.ClassComment.Missing": 1,
+            "ERROR Squiz.Commenting.FunctionComment.Missing": 8,
+            "ERROR Squiz.Commenting.VariableComment.Missing": 1,
+            "ERROR WordPress.Files.FileName.InvalidClassFileName": 1,
+            "ERROR WordPress.Files.FileName.NotHyphenatedLowercase": 1
+        },
+        "tests/Unit/OrderMetaRepositoryTest.php": {
+            "ERROR Squiz.Commenting.ClassComment.Missing": 1,
+            "ERROR Squiz.Commenting.FunctionComment.Missing": 4,
+            "ERROR Squiz.Commenting.VariableComment.Missing": 1,
+            "ERROR WordPress.Files.FileName.InvalidClassFileName": 1,
+            "ERROR WordPress.Files.FileName.NotHyphenatedLowercase": 1
+        },
+        "tests/bootstrap.php": {
+            "ERROR WordPress.Files.FileName.InvalidClassFileName": 1
+        }
+    }
+}
