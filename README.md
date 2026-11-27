@@ -1,21 +1,25 @@
 # Woo Blocks & HPOS Checkout Bridge
 
+**What to try.** Run `composer test` for isolated field/repository checks, or activate the plugin on a WooCommerce store with HPOS enabled and run `wp codexa verify-hpos`.
+
+[![Portfolio checks](https://github.com/aa71200/woo-blocks-hpos-checkout-bridge/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/aa71200/woo-blocks-hpos-checkout-bridge/actions/workflows/checks.yml)
+
 **By [Amirhossein · CodexaWP](https://github.com/aa71200)**
 
-Production-grade WooCommerce plugin demonstrating clean migration and **dual-mode B2B checkout field support** across both **Classic Checkout** (`[woocommerce_checkout]`) and **Block Checkout** (Store API), engineered with **100% HPOS (High-Performance Order Storage)** compatibility and zero duplicated business logic.
+This plugin adds optional B2B checkout fields (`codexa_vat_id` and `codexa_delivery_note`) to both **Classic Checkout** (`[woocommerce_checkout]`) and **Block Checkout** (Store API), storing all order metadata through `WC_Order` CRUD methods for **HPOS (High-Performance Order Storage)** compatibility.
 
 ---
 
 ## Why This Matters for WooCommerce Agencies
 
-Agencies maintaining high-volume B2B WooCommerce stores face a common migration bottleneck: legacy checkout customizations built around `woocommerce_checkout_fields`, `$_POST` hooks, and `update_post_meta()` silently break when stores enable **Block Checkout** or migrate to **HPOS (`custom_order_tables`)**.
+Older WooCommerce checkout customizations built around `woocommerce_checkout_fields`, direct `$_POST` reads, and `update_post_meta()` break or stop recording data when a store turns on **Block Checkout** or switches to **HPOS (`custom_order_tables`)**.
 
-This repository provides a battle-tested reference architecture that allows agencies to:
+This plugin keeps one shared domain layer (`FieldValidator` + `OrderMetaRepository`) behind both checkout modes so a store can:
 
-- **Support Classic and Block Checkout simultaneously** during phased store migrations.
-- **Eliminate duplicated validation and storage logic** through a shared Domain Layer (`FieldValidator` + `OrderMetaRepository`).
-- **Pass HPOS audits cleanly** with zero `wp_postmeta` queries and official `FeaturesUtil` compatibility declarations.
-- **Verify production/staging storage integrity** in seconds via `wp codexa verify-hpos`.
+- **Support Classic and Block Checkout side by side** during a phased checkout migration.
+- **Share one validation and storage path** across `wc_add_notice()`, Store API `RouteException`, and `WC_Order` CRUD.
+- **Pass HPOS compatibility checks** with zero `wp_postmeta` queries and explicit `FeaturesUtil` declarations.
+- **Verify order meta read/write behavior** from the CLI with `wp codexa verify-hpos`.
 
 ---
 
