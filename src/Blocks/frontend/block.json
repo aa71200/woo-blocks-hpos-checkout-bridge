@@ -1,6 +1,6 @@
 {
 	"$schema": "https://schemas.wp.org/trunk/block.json",
-	"apiVersion": 2,
+	"apiVersion": 3,
 	"name": "codexa/checkout-b2b-fields",
 	"version": "1.0.0",
 	"title": "B2B Tax & Delivery Details",
