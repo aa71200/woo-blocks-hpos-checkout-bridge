@@ -1,9 +1,11 @@
 {
-    "_comment": "Pre-existing findings from the portfolio review. Counts are limited to this file and sniff. Remove entries as code is corrected.",
+    "_comment": "Pre-existing findings and standard formatting of the generated WordPress asset manifest. Counts are limited to the listed file and sniff.",
     "files": {
         "build/index.asset.php": {
+            "ERROR NormalizedArrays.Arrays.CommaAfterLast.MissingMultiLine": 2,
             "ERROR Squiz.Commenting.FileComment.Missing": 1,
-            "ERROR WordPress.Files.FileName.NotHyphenatedLowercase": 1
+            "ERROR WordPress.Files.FileName.NotHyphenatedLowercase": 1,
+            "WARNING WordPress.Arrays.MultipleStatementAlignment.DoubleArrowNotAligned": 1
         },
         "src/Blocks/CheckoutIntegration.php": {
             "ERROR WordPress.Files.FileName.InvalidClassFileName": 1,

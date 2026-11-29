@@ -5,10 +5,11 @@
 	"author": "Amirhossein · CodexaWP (https://github.com/aa71200)",
 	"license": "GPL-2.0-or-later",
 	"scripts": {
-		"build": "wp-scripts build src/Blocks/frontend/index.js --output-path=build",
-		"start": "wp-scripts start src/Blocks/frontend/index.js --output-path=build"
+		"build": "wp-scripts build --webpack-src-dir=src/Blocks/frontend --output-path=build",
+		"start": "wp-scripts start --webpack-src-dir=src/Blocks/frontend --output-path=build"
 	},
 	"devDependencies": {
+		"@wordpress/dependency-extraction-webpack-plugin": "^6.34.0",
 		"@wordpress/scripts": "^30.0.0"
 	}
 }

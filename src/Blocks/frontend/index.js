@@ -1,4 +1,6 @@
-import { useEffect, useState, useCallback } from '@wordpress/element';
+/** @jsxRuntime classic */
+/** @jsx createElement */
+import { createElement, useEffect, useState, useCallback } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';
 import { useDispatch, useSelect } from '@wordpress/data';
 import { registerCheckoutBlock } from '@woocommerce/blocks-checkout';
