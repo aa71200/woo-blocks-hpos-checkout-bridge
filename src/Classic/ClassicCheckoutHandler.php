@@ -46,7 +46,7 @@ final class ClassicCheckoutHandler {
 	private OrderMetaRepository $repository;
 
 	/**
-	 * Constructor.
+	 * Apply the shared field rules to the shortcode checkout.
 	 *
 	 * @param FieldValidator      $validator  Shared field validator.
 	 * @param OrderMetaRepository $repository Shared HPOS repository.

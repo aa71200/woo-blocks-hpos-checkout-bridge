@@ -36,7 +36,7 @@ final class ValidationResult {
 	private array $errors;
 
 	/**
-	 * Constructor.
+	 * Keep normalized values alongside errors in validation order.
 	 *
 	 * @param string                $vat_id        Normalized VAT ID.
 	 * @param string                $delivery_note Sanitized delivery note.
@@ -48,35 +48,23 @@ final class ValidationResult {
 		$this->errors        = $errors;
 	}
 
-	/**
-	 * Check whether validation passed with zero errors.
-	 *
-	 * @return bool
-	 */
+	/** Whether any field was rejected. */
 	public function is_valid(): bool {
 		return empty( $this->errors );
 	}
 
-	/**
-	 * Get normalized VAT ID.
-	 *
-	 * @return string
-	 */
+	/** VAT ID in its normalized form. */
 	public function get_vat_id(): string {
 		return $this->vat_id;
 	}
 
-	/**
-	 * Get sanitized delivery note.
-	 *
-	 * @return string
-	 */
+	/** Plain-text delivery note after sanitization. */
 	public function get_delivery_note(): string {
 		return $this->delivery_note;
 	}
 
 	/**
-	 * Get all field-keyed validation errors.
+	 * Errors keyed by checkout field.
 	 *
 	 * @return array<string, string>
 	 */
@@ -84,11 +72,7 @@ final class ValidationResult {
 		return $this->errors;
 	}
 
-	/**
-	 * Get the first validation error message, if any.
-	 *
-	 * @return string
-	 */
+	/** First message in validation order, or an empty string. */
 	public function get_first_error_message(): string {
 		if ( empty( $this->errors ) ) {
 			return '';

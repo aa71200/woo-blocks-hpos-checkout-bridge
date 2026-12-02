@@ -37,7 +37,7 @@ final class VerifyHposCommand {
 	private OrderMetaRepository $repository;
 
 	/**
-	 * Constructor.
+	 * Use the checkout services for the temporary-order check.
 	 *
 	 * @param FieldValidator      $validator  Shared field validator.
 	 * @param OrderMetaRepository $repository Shared HPOS repository.

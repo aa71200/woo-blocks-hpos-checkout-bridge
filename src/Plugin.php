@@ -23,12 +23,12 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 /**
- * Singleton composition root wiring the shared domain layer to all adapters.
+ * Connects the Classic, Store API, display and CLI adapters.
  */
 final class Plugin {
 
 	/**
-	 * Singleton instance.
+	 * Coordinator shared by the bootstrap hooks.
 	 *
 	 * @var self|null
 	 */
@@ -55,19 +55,13 @@ final class Plugin {
 	 */
 	private bool $initialized = false;
 
-	/**
-	 * Private constructor to enforce singleton lifecycle.
-	 */
+	/** Create the dependencies used by both checkout paths. */
 	private function __construct() {
 		$this->validator  = new FieldValidator();
 		$this->repository = new OrderMetaRepository();
 	}
 
-	/**
-	 * Retrieve the singleton instance.
-	 *
-	 * @return self
-	 */
+	/** Bootstrap coordinator for this request. */
 	public static function instance(): self {
 		if ( null === self::$instance ) {
 			self::$instance = new self();

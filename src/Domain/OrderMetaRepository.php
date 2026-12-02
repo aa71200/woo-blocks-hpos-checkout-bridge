@@ -52,10 +52,9 @@ final class OrderMetaRepository {
 	}
 
 	/**
-	 * Read the saved VAT / Tax ID from an order.
+	 * Read the stored VAT ID, with an empty string for missing or non-scalar metadata.
 	 *
-	 * @param \WC_Order $order WooCommerce order object.
-	 * @return string
+	 * @param \WC_Order $order Order to read.
 	 */
 	public function get_vat_id( \WC_Order $order ): string {
 		$value = $order->get_meta( self::META_VAT_ID, true );
@@ -64,10 +63,9 @@ final class OrderMetaRepository {
 	}
 
 	/**
-	 * Read the saved delivery note from an order.
+	 * Read the stored note, with an empty string for missing or non-scalar metadata.
 	 *
-	 * @param \WC_Order $order WooCommerce order object.
-	 * @return string
+	 * @param \WC_Order $order Order to read.
 	 */
 	public function get_delivery_note( \WC_Order $order ): string {
 		$value = $order->get_meta( self::META_DELIVERY_NOTE, true );
@@ -76,7 +74,7 @@ final class OrderMetaRepository {
 	}
 
 	/**
-	 * Read both B2B fields as a keyed array.
+	 * Collect the stored values under their public checkout field keys.
 	 *
 	 * @param \WC_Order $order WooCommerce order object.
 	 * @return array{codexa_vat_id: string, codexa_delivery_note: string}
@@ -89,10 +87,9 @@ final class OrderMetaRepository {
 	}
 
 	/**
-	 * Determine whether the order contains at least one non-empty B2B field.
+	 * Whether either checkout field has a saved value.
 	 *
-	 * @param \WC_Order $order WooCommerce order object.
-	 * @return bool
+	 * @param \WC_Order $order Order to read.
 	 */
 	public function has_meta( \WC_Order $order ): bool {
 		return '' !== $this->get_vat_id( $order ) || '' !== $this->get_delivery_note( $order );

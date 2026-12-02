@@ -45,7 +45,7 @@ final class StoreApiExtension {
 	private OrderMetaRepository $repository;
 
 	/**
-	 * Constructor.
+	 * Share validation and order storage with Classic Checkout.
 	 *
 	 * @param FieldValidator      $validator  Shared field validator.
 	 * @param OrderMetaRepository $repository Shared HPOS repository.

@@ -28,7 +28,7 @@ final class OrderMetaRenderer {
 	private OrderMetaRepository $repository;
 
 	/**
-	 * Constructor.
+	 * Read display values through the order metadata repository.
 	 *
 	 * @param OrderMetaRepository $repository Shared HPOS repository.
 	 */

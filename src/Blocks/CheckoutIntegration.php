@@ -26,11 +26,7 @@ final class CheckoutIntegration implements IntegrationInterface {
 	 */
 	private const SCRIPT_HANDLE = 'codexa-checkout-bridge-blocks';
 
-	/**
-	 * Integration identifier used by WooCommerce Blocks.
-	 *
-	 * @return string
-	 */
+	/** Match the Store API extension namespace. */
 	public function get_name(): string {
 		return StoreApiExtension::NAMESPACE;
 	}
@@ -46,7 +42,7 @@ final class CheckoutIntegration implements IntegrationInterface {
 	}
 
 	/**
-	 * Script handles to enqueue on the frontend Checkout Block.
+	 * Frontend field bundle.
 	 *
 	 * @return array<int, string>
 	 */
@@ -55,7 +51,7 @@ final class CheckoutIntegration implements IntegrationInterface {
 	}
 
 	/**
-	 * Script handles to enqueue inside the block editor.
+	 * Reuse the frontend field bundle in the editor.
 	 *
 	 * @return array<int, string>
 	 */
