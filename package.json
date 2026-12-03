@@ -1,7 +1,7 @@
 {
 	"name": "woo-blocks-hpos-checkout-bridge",
 	"version": "1.0.0",
-	"description": "Dual-mode Classic and Block Checkout (Store API) B2B fields bridge with 100% HPOS compatibility.",
+	"description": "WooCommerce Classic and Block Checkout fields (Store API) backed by HPOS order CRUD.",
 	"author": "Amirhossein · CodexaWP (https://github.com/aa71200)",
 	"license": "GPL-2.0-or-later",
 	"scripts": {

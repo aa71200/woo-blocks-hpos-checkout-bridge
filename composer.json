@@ -1,6 +1,6 @@
 {
 	"name": "codexawp/woo-blocks-hpos-checkout-bridge",
-	"description": "Production-grade WooCommerce bridge providing dual-mode Classic & Block Checkout (Store API) B2B fields with 100% HPOS CRUD compatibility.",
+	"description": "WooCommerce Classic and Block Checkout fields (Store API) backed by HPOS order CRUD.",
 	"type": "wordpress-plugin",
 	"license": "GPL-2.0-or-later",
 	"authors": [

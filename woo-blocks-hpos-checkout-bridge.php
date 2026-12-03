@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Woo Blocks & HPOS Checkout Bridge
  * Plugin URI:        https://github.com/aa71200/woo-blocks-hpos-checkout-bridge
- * Description:       Dual-mode Classic and Block Checkout (Store API) B2B fields bridge with 100% HPOS CRUD compatibility.
+ * Description:       WooCommerce Classic and Block Checkout fields (Store API) backed by HPOS order CRUD.
  * Version:           1.0.0
  * Author:            Amirhossein · CodexaWP
  * Author URI:        https://github.com/aa71200
