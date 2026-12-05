@@ -1,5 +1,7 @@
 # Woo Blocks & HPOS Checkout Bridge
 
+[![Portfolio checks](https://github.com/aa71200/woo-blocks-hpos-checkout-bridge/actions/workflows/checks.yml/badge.svg)](https://github.com/aa71200/woo-blocks-hpos-checkout-bridge/actions/workflows/checks.yml)
+
 Add an optional VAT ID and delivery note to WooCommerce checkout. Both checkout paths use `FieldValidator` and `OrderMetaRepository`. The repository reads and writes order metadata with `WC_Order` CRUD.
 
 ## Where the fields go
